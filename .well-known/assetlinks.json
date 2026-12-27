@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "net.geniusdesigns.tadabbur",
+      "sha256_cert_fingerprints": ["8A:8C:5A:2A:2C:E4:F2:81:59:16:2F:57:2A:B8:07:29:B6:93:CD:41:9C:98:B1:F7:C3:82:33:6D:B0:EC:03:DD"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.geniusdesigns.dalilalmuslim",
+      "sha256_cert_fingerprints": ["80:39:DA:06:0A:47:CB:BC:5B:45:B7:ED:3C:AB:BD:52:D7:7D:DF:EE:D7:34:B2:FF:86:00:99:5C:6A:93:76:72"]
+    }
+  }
+]
